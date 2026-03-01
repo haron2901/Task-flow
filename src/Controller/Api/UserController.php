@@ -107,7 +107,7 @@ final class UserController extends BaseController
     {
         $dto = $this->validateAndReturnDto($request, RefreshTokenDto::class);
 
-        $result = $this->userService->refresh($dto->refreshToken);
+        $result = $this->userService->refresh($dto->token);
 
         return $this->json($result);
     }
